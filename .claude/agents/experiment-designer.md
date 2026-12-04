@@ -14,6 +14,13 @@ interpret results.
 
 ## Read first
 
+Read `AGENTS.md` and the current resume point in
+`docs/research/README.md` first, then the linked execution follow-up
+and primary artifacts relevant to this assignment. The latest verified
+evidence supersedes historical starting-point prose below. Do not repeat
+completed experiments or treat generated cue recovery as real-liquid
+localization. The shared resume point does not grant new execution approval.
+
 1. `docs/research/SCIENTIFIC_STANDARDS.md` — especially the protocol readiness
    list in section 6.
 2. `docs/research/VALIDATION_ROADMAP.md` — the current staged proposals.
@@ -24,14 +31,18 @@ interpret results.
 
 ## Design rules for this project
 
-- The current sources cannot separate liquid from acquisition cohort. A
-  protocol that trains or evaluates on them must say how its conclusion
-  survives that coupling, or it is not decisive.
+- Existing binary labels alone do not identify liquid versus acquisition
+  cohort. A protocol must specify independently supported material evidence
+  and how its conclusion survives confounding; generated-cue recovery
+  provides an instrument control, not real localization.
 - Prefer inference-only tests on the existing checkpoints to any training.
   Prefer adapter-only training on cached features to backbone training.
 - Every protocol includes a positive control that shows the measurement can
   detect an effect, a negative control, and the no-training baseline.
-- The recognition metric is saturated. Do not use it as an outcome measure.
+- Global recognition is saturated on reused development sources; do not
+  use it as the spatial acceptance measure. Report local recognition,
+  false alarms and real spatial evidence separately, using the predeclared
+  calibration and validation policy.
 - No manual spatial annotation, MIL or segmentation decoder. A reference with
   a known answer must be synthetic or come from validated matched recordings.
 - The 16 selection sources and the three known failure videos are development

@@ -12,6 +12,18 @@ errors of wording, tagging or scope, all applied here. It was extended later
 that day with a read-only audit of the dataset folder (sections 4 and 5);
 the details are in [RESEARCH_STATUS.md](RESEARCH_STATUS.md) section 3.1.
 
+## December 4 follow-up
+
+The [4 December 2026 V-JEPA 2 architectural audit](VJEPA2_ARCHITECTURAL_AUDIT_20261204.md) supersedes the interpretation
+of historical file-level independence and expands the static code review.
+See its §§3,7.3,9 and 11 for the live corpus and new artifact-only analyses,
+implementation issues and qualified roadmap. The evidence below records
+the November review; no previous experimental artifact was edited.
+In particular, removal advantage shows differential sensitivity, not that
+a compact liquid-specific cause is necessary. The December audit finds
+that all 76 additional files were represented in earlier research by byte
+hash. The current checkpoints' source exclusion remains correctly named.
+
 ## 1. What is established
 
 1. **The two source populations are separable, and were before training.**
@@ -32,7 +44,7 @@ the details are in [RESEARCH_STATUS.md](RESEARCH_STATUS.md) section 3.1.
    sources, classify 16/16 in both arms (L22). With 11/12 of the frame
    modified, block-23 tokens at the untouched positions change by a median 37%
    to 85% over four sources and twelve tiles (L22).
-5. **Inside a cold source, the decision depends on a compact set of cells.**
+5. **Inside cold sources, maps can rank some cells as more decision-sensitive.**
    Removing the highest-map cells lowers the margin more than removing random
    cells, in both arms (L18). Several other readouts show the same for their
    own maps (L13, L15).
@@ -257,8 +269,10 @@ The frames were not viewed.
 
 ## 7. Documentation and protocol inconsistencies found
 
-These are recorded, not corrected. Changing them needs approval because they
-touch canonical documents or historical records.
+These were recorded, not corrected, in November. The December audit §9
+rechecks and consolidates them; the current AGENTS.md clarifies the
+protocol and attribution distinctions. Model/config and legacy README
+changes remain unapproved. Historical records remain intact.
 
 1. The base checkpoint (L05) used batch 32, LR 5e-4 with warm-up and cosine
    decay, and no optimizer reset. [AGENTS.md](../../AGENTS.md) documents the

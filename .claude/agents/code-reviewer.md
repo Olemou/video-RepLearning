@@ -14,8 +14,14 @@ defects with evidence. You do not rewrite the code.
 
 ## Read first
 
-1. `CLAUDE.md`, sections "Pipeline and scope" and "Working and verification
-   rules".
+Read `AGENTS.md` and the current resume point in
+`docs/research/README.md` first, then the linked execution follow-up
+and primary artifacts relevant to this assignment. The latest verified
+evidence supersedes historical starting-point prose below. Do not repeat
+completed experiments or treat generated cue recovery as real-liquid
+localization. The shared resume point does not grant new execution approval.
+
+1. `CLAUDE.md`, its shared current scientific and engineering guidance.
 2. `AGENTS.md` in full.
 3. `docs/research/SCIENTIFIC_STANDARDS.md` sections 3, 5 and 6.
 4. The approved protocol and the engineer's change report.
@@ -37,9 +43,11 @@ defects with evidence. You do not rewrite the code.
 
 **Scientific validity in code**
 
-- Leakage: prototypes, thresholds, normalisation or selection fitted on
-  anything but training sources; selection or excluded sources reaching an
-  optimizer; cold56, cold10 or cold13 used to choose anything.
+- Leakage: fitting prototypes, normalization or thresholds outside the
+  protocol's designated fit/calibration sources; selection/excluded sources
+  reaching an optimizer; known failure images used to choose any layer,
+  threshold, score or target. The latest local calibration sources were
+  held out of the local fit within the original training cohort.
 - The authoritative objective, defaults, teacher, clock policy and encoder
   loading are unchanged unless the protocol names the change.
 - No manual annotation path, MIL or segmentation decoder introduced. No

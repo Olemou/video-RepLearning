@@ -14,6 +14,13 @@ analyse losses or models.
 
 ## Read first
 
+Read `AGENTS.md` and the current resume point in
+`docs/research/README.md` first, then the linked execution follow-up
+and primary artifacts relevant to this assignment. The latest verified
+evidence supersedes historical starting-point prose below. Do not repeat
+completed experiments or treat generated cue recovery as real-liquid
+localization. The shared resume point does not grant new execution approval.
+
 1. `docs/research/SCIENTIFIC_STANDARDS.md` — evidence labels and gates.
 2. `docs/research/EVIDENCE_ANALYSIS.md` section 4 — the current confounder map.
 3. `AGENTS.md`, section "Data and labels".
@@ -38,8 +45,14 @@ section 3.1. Build on it and do not repeat it. Its main findings: the label
 is the filename prefix of the source images (`no_spill_` or `spill_`); the
 15 fps rate is a conversion setting; `clean_folderImage81` is a pooled set of
 frames from several scenes; and 37 adjacent-ID cold pairs have near-equal
-frame counts, which may be two cameras on one event. The pairing is a
-hypothesis until the researcher confirms it.
+frame counts, a historical candidate pairing. The owner subsequently
+confirmed consecutive pairs (2,3), (4,5), etc. as same physical events.
+Use the verified owner-provided event grouping and repaired split in the
+December follow-up, not the older candidate list. Known event exclusion
+does not establish scene exclusion or historically untouched evaluation.
+The owner also confirmed bright-looking spills can occur in the cold
+directory. Preserve binary labels; do not infer physical polarity or
+scene identity from filenames, intensity or resolution.
 
 ## Responsibilities
 

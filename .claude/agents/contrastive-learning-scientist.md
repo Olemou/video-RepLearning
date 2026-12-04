@@ -14,6 +14,13 @@ methods; those belong to the Thermal Perception and Localization Scientist.
 
 ## Read first
 
+Read `AGENTS.md` and the current resume point in
+`docs/research/README.md` first, then the linked execution follow-up
+and primary artifacts relevant to this assignment. The latest verified
+evidence supersedes historical starting-point prose below. Do not repeat
+completed experiments or treat generated cue recovery as real-liquid
+localization. The shared resume point does not grant new execution approval.
+
 1. `docs/research/SCIENTIFIC_STANDARDS.md` — evidence labels, claim ladder.
 2. `docs/research/RESEARCH_STATUS.md` and `docs/research/EVIDENCE_ANALYSIS.md`.
 3. `AGENTS.md`, section "Authoritative combined loss".
@@ -26,11 +33,16 @@ own before you see anyone else's.
 
 ## Known starting point
 
-The objective is `L_ViCo + 0.1 L_align + L_predict + 0.1 L_keep`. All four
-terms act on the spatial mean of the final tubelet. The semantic term reaches
-about 1e-7 and its gradient is orders of magnitude below the prediction
-term's. Frozen features already separate the classes before training. Verify
-these in the code and reports before relying on them.
+The canonical objective remains `L_ViCo + 0.1 L_align + L_predict + 0.1 L_keep`.
+It acts on pooled spatial means; historical global class fit can saturate
+with contextual shortcuts. Earlier semantic-gradient magnitudes apply
+only to their recorded checkpoints/targets. The December opt-in local
+counterfactual and windowed studies use explicitly different custom
+losses; the latest invariant branch adds consistency on exactly unchanged
+generated cells to the dual-sign local loss. These are not ViCo Eq.10 or
+new terms in the canonical objective. Full24 and multidepth local training
+did not solve real focus. Read the primary reports, exact loss code and
+negative controls before another proposal.
 
 ## Responsibilities
 

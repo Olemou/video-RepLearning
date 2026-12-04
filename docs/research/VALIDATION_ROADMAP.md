@@ -3,8 +3,10 @@
 Audit date: 2026-11-10. Revised the same day after a first skeptical review
 and after the read-only dataset audit
 ([RESEARCH_STATUS.md](RESEARCH_STATUS.md) section 3.1).
-**Nothing in this file has been run, implemented or approved.** Every item is
-a proposal with status UNTESTED. Each needs a full protocol from the
+These November protocols are historical proposals. The subsequent
+[December execution follow-up](SPILL_GROUNDING_FOLLOWUP_20261204.md) records
+which bounded diagnostics actually ran and their negative results. Untested
+proposals still need a protocol. Each needs a full protocol from the
 Experiment Designer, review by the Statistical Evaluation Reviewer and the
 Skeptical Scientific Reviewer, and explicit approval from the researcher
 before any code is written or any job is launched. Gates are defined in
@@ -14,6 +16,30 @@ Hypotheses H1 to H7 and rivals R1 to R6 are defined in
 [OPEN_QUESTIONS_AND_HYPOTHESES.md](OPEN_QUESTIONS_AND_HYPOTHESES.md). How the
 researcher's literature review bears on this roadmap is in
 [LITERATURE_NOTES.md](LITERATURE_NOTES.md).
+
+## December 4 roadmap update
+
+The [4 December 2026 V-JEPA 2 architectural audit](VJEPA2_ARCHITECTURAL_AUDIT_20261204.md) §11 provides the current prioritized
+P0–P6 roadmap and necessary revisions to O/A/B/C/D/E. The November
+protocols below are historical proposals, not approvals. In particular:
+
+- The source-excluded videos are all historically exposed by byte hash.
+  Even the subset without a presumed paired partner is not certified
+  independent events. Existing-file tests are development diagnostics.
+- A tile's score effect is not proof of a sufficient/necessary cue; account
+  for context and transplant seams. Motion energy may not be pouring;
+  temporal median is not necessarily person-free. Flat margin does not
+  eliminate an action/appearance cue. See P2.
+- The future split must accept mixed-label physical scene groups; the
+  present source splitter cannot do that.
+- Known-cause calibration, matched acquisition and independent reference
+  validation precede any new real-spill local objective. No manual spatial
+  annotations, MIL or decoder remain standing constraints. No old automatic
+  candidate is accepted as true material identity.
+
+The researcher subsequently authorized bounded real-data investigation and
+corrective work; the execution follow-up records the actual scopes. Real-liquid
+local target training is not justified until independent target validation.
 
 ## Principles
 
@@ -33,7 +59,7 @@ researcher's literature review bears on this roadmap is in
 5. **Group by event before counting.** Until the two-view pairing of cold
    sources is confirmed or refuted, treat each adjacent-ID pair as one unit
    in any split, bootstrap or count, and use only the 17 excluded cold
-   sources without a partner in the 80-source study as "unseen events".
+   sources without a partner in the 80-source study as a conservative subset without a presumed partner, not verified unseen events.
 6. **Prefer the cheapest test that can reject a hypothesis, and state the
    decision rule before looking.**
 7. **Standing constraints:** no manual spatial annotation, MIL or
@@ -141,10 +167,10 @@ setup cue (H1) without showing what the cue is.
 - **Design:** slide the window across each full recording. Regress the margin
   on an automatic per-window motion-energy scalar. Cohort, scene and the
   static liquid are constant within a recording.
-- **Companion:** encode a person-free static clip made by repeating a
-  per-recording temporal-median image. This image is not treated as dry.
+- **Companion:** encode a static clip made by repeating a
+  per-recording temporal-median image (not necessarily person-free). This image is not treated as dry.
 - **Reading:** margin that follows motion, or that collapses for the static
-  clip, supports H1c. A flat margin eliminates it.
+  clip, is consistent with H1c but is not diagnostic of pouring. A flat margin alone does not eliminate H1c.
 - **Unit:** windows are repeated measures of one source.
 
 ### B5 — Resolution equalisation replication (low priority)

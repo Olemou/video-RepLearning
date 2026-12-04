@@ -6,12 +6,22 @@ not copy bibliographies. Evidence labels are defined in
 [SCIENTIFIC_STANDARDS.md](SCIENTIFIC_STANDARDS.md); ledger tags such as L08
 refer to [RESEARCH_STATUS.md](RESEARCH_STATUS.md).
 
+## December 4 source review
+
+The [4 December 2026 V-JEPA 2 architectural audit](VJEPA2_ARCHITECTURAL_AUDIT_20261204.md) §§4,6,7 records newly opened primary
+V-JEPA 2 paper/official implementation, LeGrad, attention rollout,
+input attribution, normalization and weak-localization evaluation sources.
+The original ViCo-LWIR PDF was re-read against current loss code.
+This adds directly verified architecture/interpretation facts; it does
+not upgrade the November paywalled method claims to full-text verification.
+Use that audit rather than duplicating the source summaries here.
+
 ## 1. The three pools of sources
 
 | Pool | Where | Verification status on 2026-11-10 |
 |---|---|---|
 | Sources cited inside the experiment reports | Listed by topic in [EVIDENCE_ANALYSIS.md](EVIDENCE_ANALYSIS.md) section 8 | REPORTED. Not re-opened in the audit |
-| The researcher's focused review of weakly supervised contrastive video learning | [`Weakly_Supervised_Contrastive_Learning_Video_Thermal_Spill_2026.md`](../../Claude_Scientific_Discovery_Lab/Weakly_Supervised_Contrastive_Learning_Video_Thermal_Spill_2026.md) | Checked on 2026-11-10 (section 7). All seven sources exist as described. Three were read in full text; four are behind a publisher paywall and were confirmed from metadata, an abstract or released code only |
+| The researcher's focused review of weakly supervised contrastive video learning | `Claude_Scientific_Discovery_Lab/Weakly_Supervised_Contrastive_Learning_Video_Thermal_Spill_2026.md` (historical source path; absent from this checkout, summarized in this document) | Checked on 2026-11-10 (section 7). All seven sources exist as described. Three were read in full text; four are behind a publisher paywall and were confirmed from metadata, an abstract or released code only |
 | Sources found by the Literature and Novelty Researcher on 2026-11-10 | Section 7.3 | Opened by the agent; depth stated per item |
 | Leads recalled by the Principal Investigator | [OPEN_QUESTIONS_AND_HYPOTHESES.md](OPEN_QUESTIONS_AND_HYPOTHESES.md) section 7 | Unverified leads |
 
@@ -202,3 +212,36 @@ and no work on near-total label and source coupling. Neither is a claim of
 absence. Unverified leads the agent listed but did not open: UMIL (CVPR
 2023), SMERF, SaCo (arXiv 2404.01415), "Spatio-Temporal Perturbations for
 Video Attribution" (arXiv 2109.00222), D²MIL (CVPR 2026).
+
+## December 4 execution follow-up: confirmed multi-view events
+
+New primary-source checks after the researcher confirmed the cold event pairs:
+- Sermanet et al., [Time-Contrastive Networks: Self-Supervised Learning from Multi-View Observation](https://openaccess.thecvf.com/content_cvpr_2017_workshops/w5/papers/Sermanet_Time-Contrastive_Networks_Self-Supervised_CVPR_2017_paper.pdf),
+  CVPR workshop 2017, contrasts corresponding-time views with temporal
+  neighbors. Their pouring demonstration is particularly relevant to
+  view-invariant event-state recognition, but not evidence of region-level
+  liquid identification. Our converted MP4 durations and matched-profile
+  audit do not provide trustworthy corresponding capture instants for all
+  pairs (cold56/57 differ by 202 playback frames).
+- Yuan et al., [Contextualized Spatio-Temporal Contrastive Learning with Self-Supervision](https://openaccess.thecvf.com/content/CVPR2022/papers/Yuan_Contextualized_Spatio-Temporal_Contrastive_Learning_With_Self-Supervision_CVPR_2022_paper.pdf),
+  CVPR 2022, uses region-level cross-view prediction alongside holistic
+  learning, distinguishing local evolving representations from simple
+  episode agreement. This motivates a separate local branch, but supplies
+  neither a thermal material reference nor a correspondence guarantee for
+  our physically distinct camera positions.
+- Jabri, Owens and Efros, [Space-Time Correspondence as a Contrastive Random Walk](https://arxiv.org/abs/2006.14613),
+  NeurIPS 2020, optimizes cycle return probabilities on patch-affinity
+  paths through video. It learns matching without material labels; their
+  label propagation evaluations use an initial labeled frame. The cycle
+  objective alone can represent a moving person or stable texture rather
+  than liquid. Do not silently adopt its reversed-frame pretext into the
+  authoritative causal future predictor.
+
+**Inference from our measured results:** a view-consistent global loss could
+reinforce the same shared activity that currently confounds the episode
+labels. Correspondence learning is useful only as a separate measurement
+stage with verified timing, geometry, occlusion and local target validity.
+It does not resolve the identifiability of static liquid in disjoint clean
+and spill scenes. The measured paired-event timing results and scope are in
+[the execution follow-up](SPILL_GROUNDING_FOLLOWUP_20261204.md). No new
+multi-view training loss was introduced on the real sources.

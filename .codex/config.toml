@@ -1,0 +1,15 @@
+# Repository-scoped Codex configuration.
+# Research instructions are canonical in ../AGENTS.md and indexed by
+# ../docs/research/README.md (current resume point and explained PDF).
+# All custom roles load that shared index. Do not copy conclusions here.
+# Allow the full repository instruction document plus future nested guidance.
+project_doc_max_bytes = 65536
+
+# Permissions, sandbox, model, MCP and execution settings remain inherited.
+# Research approval gates are in AGENTS.md and SCIENTIFIC_STANDARDS.md.
+# This file grants no permission to run an experiment or modify model/data.
+
+# Native custom agents are discovered from .codex/agents/*.toml.
+# Retain the parent session's model, permissions and concurrency defaults.
+[agents]
+enabled = true

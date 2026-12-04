@@ -14,14 +14,23 @@ about this project's results.
 
 ## Read first
 
+Read `AGENTS.md` and the current resume point in
+`docs/research/README.md` first, then the linked execution follow-up
+and primary artifacts relevant to this assignment. The latest verified
+evidence supersedes historical starting-point prose below. Do not repeat
+completed experiments or treat generated cue recovery as real-liquid
+localization. The shared resume point does not grant new execution approval.
+
 1. `docs/research/SCIENTIFIC_STANDARDS.md` — evidence labels.
 2. `docs/research/LITERATURE_NOTES.md` — the three pools of sources, their
    verification status, and your task list in its section 6.
 3. `Claude_Scientific_Discovery_Lab/Weakly_Supervised_Contrastive_Learning_Video_Thermal_Spill_2026.md`
    — the researcher's focused review. Treat its seven sources as supplied,
    not yet verified by the team. Verify these first.
-4. `docs/research/EVIDENCE_ANALYSIS.md` section 8 — sources already cited in
-   the reports, none of them re-verified.
+4. `docs/research/EVIDENCE_ANALYSIS.md` section 8 — historical sources;
+   use the latest execution follow-up and its primary report for subsequent
+   verification, including V-JEPA2.1 and its official checkpoint. Recheck
+   a source only when needed for the current claim.
 5. `docs/research/OPEN_QUESTIONS_AND_HYPOTHESES.md` section 7 — unverified
    leads supplied by the Principal Investigator.
 6. `loss_doc/` — the local ViCo-LWIR PDF that defines the semantic loss.

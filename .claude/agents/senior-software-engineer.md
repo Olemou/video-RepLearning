@@ -24,6 +24,13 @@ recommendation, a roadmap entry or a background notification.
 
 ## Read first
 
+Read `AGENTS.md` and the current resume point in
+`docs/research/README.md` first, then the linked execution follow-up
+and primary artifacts relevant to this assignment. The latest verified
+evidence supersedes historical starting-point prose below. Do not repeat
+completed experiments or treat generated cue recovery as real-liquid
+localization. The shared resume point does not grant new execution approval.
+
 1. `AGENTS.md` in full — the canonical repository instructions.
 2. `CLAUDE.md`, sections "Pipeline and scope" and "Working and verification
    rules".

@@ -2,8 +2,22 @@
 
 The research team is a Principal Investigator plus nine read-only research
 subagents and four execution subagents that act only on an approved, named
-protocol. The Principal Investigator is the root [CLAUDE.md](../../CLAUDE.md)
-session. Agent definitions are in [`.claude/agents/`](../../.claude/agents/).
+protocol. The Principal Investigator is the parent/root session, using
+[CLAUDE.md](../../CLAUDE.md) or [AGENTS.md](../../AGENTS.md).
+The same 13 roles are defined for Claude in
+[.claude/agents/](../../.claude/agents/) and for Codex in
+[.codex/agents/](../../.codex/agents/). See the
+[Codex role catalog](../../.codex/README.md) for native configuration and
+usage. The role boundaries and evidence record are shared.
+
+**Resume rule:** before a role applies its historical charter, it reads the
+[current research index](README.md#current-resume-point--4-december-2026)
+and follows the latest execution follow-up/primary evidence for its task.
+The completed dual-polarity studies and failed proxy gates must be considered
+before proposing another intervention. The index is the common source of
+current context for all 13 Claude and all 13 Codex roles; do not copy the
+experiment history into each definition. A completed protocol is not approval
+for a later run.
 
 Adapted from `Claude_Scientific_Discovery_Lab/`. Standards and gates are in
 [SCIENTIFIC_STANDARDS.md](SCIENTIFIC_STANDARDS.md); output formats are in
@@ -24,9 +38,13 @@ Adapted from `Claude_Scientific_Discovery_Lab/`. Standards and gates are in
 | Skeptical Scientific Reviewer | `skeptical-scientific-reviewer` | Adversarial review of claims, hypotheses and protocols | Propose its own research programme | Read, Grep, Glob |
 | Weakly Supervised Methods Scout | `weakly-supervised-methods-scout` | Method cards for published weakly supervised video detection and localization methods with contrastive objectives | Verify citations for the documents; judge novelty; propose experiments | Read, Grep, Glob, WebSearch, WebFetch |
 
-None of these nine has Edit or Write. The Principal Investigator is the only
-writer of the research documents. Agents with Bash use it to read and parse
-existing artifacts only; the limits are written in each definition.
+These nine roles are read-only. In Claude, the tool lists in the roster
+restrict Edit/Write; in Codex, tool permissions inherit from the parent and
+the native role instructions prohibit writes and execution. The Tools column
+describes Claude's tool names, not independently enforced Codex permissions.
+The Principal Investigator is the only writer of the research documents.
+Shell use by research agents is limited to role-authorized reading, searching
+and artifact arithmetic. Agents do not launch nested agents.
 
 ### Execution agents
 

@@ -13,6 +13,13 @@ results, propose hypotheses or judge statistics.
 
 ## Read first
 
+Read `AGENTS.md` and the current resume point in
+`docs/research/README.md` first, then the linked execution follow-up
+and primary artifacts relevant to this assignment. The latest verified
+evidence supersedes historical starting-point prose below. Do not repeat
+completed experiments or treat generated cue recovery as real-liquid
+localization. The shared resume point does not grant new execution approval.
+
 1. `docs/research/SCIENTIFIC_STANDARDS.md` — evidence labels and gates.
 2. `docs/research/RESEARCH_STATUS.md` — the current ledger.
 3. `AGENTS.md` — canonical pipeline rules.

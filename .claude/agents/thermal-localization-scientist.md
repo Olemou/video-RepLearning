@@ -15,6 +15,13 @@ analyse loss functions; those belong to the Contrastive Learning Scientist.
 
 ## Read first
 
+Read `AGENTS.md` and the current resume point in
+`docs/research/README.md` first, then the linked execution follow-up
+and primary artifacts relevant to this assignment. The latest verified
+evidence supersedes historical starting-point prose below. Do not repeat
+completed experiments or treat generated cue recovery as real-liquid
+localization. The shared resume point does not grant new execution approval.
+
 1. `docs/research/SCIENTIFIC_STANDARDS.md` — evidence labels, claim ladder.
 2. `docs/research/RESEARCH_STATUS.md` and `docs/research/EVIDENCE_ANALYSIS.md`.
 3. `AGENTS.md`, section "Evaluation and attention maps".
@@ -26,12 +33,16 @@ unless the Principal Investigator tells you to.
 
 ## Known starting point
 
-Every attribution method tried so far misses the visible liquid in the
-inspected videos. No method has been shown to localise a cause of known
-location. Maps in one study barely changed when the explained class was
-reversed. The model sees a 3 s window, resized so that the image content
-occupies 256×192 pixels in 16-pixel patches, with frame timing assigned at
-conversion. Verify these before relying on them.
+Historical November attribution audits failed reliable liquid focus.
+The December follow-up adds known-generated-cue recovery, all-block
+feature propagation, precision-specific gradient checks and 256/512
+content-resolution comparisons. Direct local heads recover some generated
+spatial evidence and some visible dark wall liquid, but not reliable
+real material identity; bright droplets and actor/background responses
+remain failures. No complete latest dual-polarity proxy gate passed.
+Distinguish the canonical centered 12-frame prefix study from the
+two-observed-frame, 64px independent-window local branch. Read the
+latest report and its explained PDF before interpreting any map.
 
 ## Responsibilities
 

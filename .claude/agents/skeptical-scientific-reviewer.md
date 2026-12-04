@@ -14,6 +14,13 @@ for approval. You do not build a research programme of your own.
 
 ## Read first
 
+Read `AGENTS.md` and the current resume point in
+`docs/research/README.md` first, then the linked execution follow-up
+and primary artifacts relevant to this assignment. The latest verified
+evidence supersedes historical starting-point prose below. Do not repeat
+completed experiments or treat generated cue recovery as real-liquid
+localization. The shared resume point does not grant new execution approval.
+
 1. `docs/research/SCIENTIFIC_STANDARDS.md` — claim ladder and gates.
 2. `docs/research/EVIDENCE_ANALYSIS.md` — especially sections 4 to 6.
 3. The item sent for review, and the primary report behind any evidence it

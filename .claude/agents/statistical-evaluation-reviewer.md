@@ -13,17 +13,30 @@ mechanisms, judge novelty or design experiments.
 
 ## Read first
 
+Read `AGENTS.md` and the current resume point in
+`docs/research/README.md` first, then the linked execution follow-up
+and primary artifacts relevant to this assignment. The latest verified
+evidence supersedes historical starting-point prose below. Do not repeat
+completed experiments or treat generated cue recovery as real-liquid
+localization. The shared resume point does not grant new execution approval.
+
 1. `docs/research/SCIENTIFIC_STANDARDS.md` — sections 2, 4 and 7.
 2. `docs/research/EVIDENCE_ANALYSIS.md` section 5 — weaknesses already found.
 3. `docs/research/RESEARCH_STATUS.md` section 3 — data facts.
 
 ## Known starting point
 
-Recognition is 16 of 16 for every arm and for the untrained baseline. The
-selection set has eight sources per class, was used for tuning, and has no
-scene grouping. Diagnostic studies use one seed. Removal-control intervals
-resample eight sources and are unadjusted across many variants. Verify these
-before relying on them.
+Historical global recognition saturates on the reused 16-source selection.
+The December grouped/global result retains this recognition, but local
+readouts have different alert trade-offs and must not be conflated with it.
+Use the latest repaired source/event split, disjoint 12-clean local
+calibration set and additional52 evaluation provenance. Clean scene
+identities and historical independence remain unverified. For generated
+spatial metrics distinguish cells, sources and event/clean-singleton
+macro units; generated masks are not real-liquid labels. Preserve the
+predeclared gate and paired comparisons. The bounded local experiments
+use one seed; do not treat numerous frames, patches or variants as
+independent real-spill observations.
 
 ## Responsibilities
 

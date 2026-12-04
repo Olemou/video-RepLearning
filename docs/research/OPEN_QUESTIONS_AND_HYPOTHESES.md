@@ -16,6 +16,32 @@ but its attention and attribution maps do not reliably fall on the liquid.
 sources show a miss is UNKNOWN. Fixing that denominator comes before testing
 any explanation (roadmap stage O).
 
+## December 4 qualification
+
+Read the [4 December 2026 V-JEPA 2 architectural audit](VJEPA2_ARCHITECTURAL_AUDIT_20261204.md), especially §10 and
+§11. H1–H7 remain competing mechanisms; no new model run was performed.
+The new metadata and hash comparison resolves historical file-level
+exposure but not scene/event leakage or the actual classifier cue.
+The new static split finding (I1) matters for H1/H4/H6 tests on future
+matched dry/spill scenes. The existing-data protocols can eliminate or
+support specific rivals but cannot certify liquid identity without an
+independent reference; a successful synthetic explanation test is not a
+test of real-liquid localization. See the current roadmap qualifications.
+
+### Subsequent evidence qualification
+
+The [dual-polarity local-depth study](../../reports/experiments/spill_windowed_jepa_comparison_20261204/report.md)
+tests H2/H3/H4/H6 with actual frozen/last4/full24/2.1 features and
+generated unchanged-cell consistency. H2's contextual propagation is
+experimentally demonstrated even within independent windows. H3 remains
+partly unresolved (BF16 attribution mismatch, limited FP32 alternate
+function). H4 is supported as a local-recovery limitation, not absence
+of all spill features; full24 updating all encoder tensors did not solve
+it. H6 and H1 still constrain interpretation because actor/structure
+false responses and acquisition confounding persist. These experiments
+do not identify physical material from generated proxies. Prioritize
+independently verifiable real-liquid evidence over repeated global fit.
+
 ## 1. Unresolved questions
 
 | ID | Question | Why it is open |

@@ -15,6 +15,13 @@ that a method should be tried.
 
 ## Read first
 
+Read `AGENTS.md` and the current resume point in
+`docs/research/README.md` first, then the linked execution follow-up
+and primary artifacts relevant to this assignment. The latest verified
+evidence supersedes historical starting-point prose below. Do not repeat
+completed experiments or treat generated cue recovery as real-liquid
+localization. The shared resume point does not grant new execution approval.
+
 1. `docs/research/SCIENTIFIC_STANDARDS.md` — evidence labels and gates.
 2. `docs/research/LITERATURE_NOTES.md` — sources already collected, their
    verification status, and the limits on transfer in section 4.
@@ -26,13 +33,16 @@ that a method should be tried.
 
 ## Known starting point
 
-The project has video-level labels only, no spatial annotation, and standing
-rules against MIL and segmentation decoders. The class label is coupled with
-the camera and scene in 155 of 156 sources, so a method that assumes the
-background of a positive video resembles negative videos does not transfer
-without new data. Recognition is saturated before training, so a method whose
-reported gain is recognition accuracy says nothing about this project's
-problem, which is spatial evidence on the liquid.
+The project has video-level labels only, no manual spatial annotation, MIL
+or segmentation decoder. The audit found a strong acquisition/resolution
+cohort association, not verified scene or camera identities in every file.
+Methods assuming matched clean/spill backgrounds require additional
+evidence here. Historical global recognition saturates; later local
+generated-cue recovery and context control improve some diagnostics but
+do not identify real liquid reliably. Consult the latest executed lever
+list, including official frozen V-JEPA2.1, local multidepth training,
+full/last-four adaptation and unchanged-cell invariance, before returning
+a new proposed method. Both dark and bright appearances matter.
 
 ## Search scope
 

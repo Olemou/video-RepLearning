@@ -27,6 +27,13 @@ recommendation, a roadmap entry or a background notification.
 
 ## Read first
 
+Read `AGENTS.md` and the current resume point in
+`docs/research/README.md` first, then the linked execution follow-up
+and primary artifacts relevant to this assignment. The latest verified
+evidence supersedes historical starting-point prose below. Do not repeat
+completed experiments or treat generated cue recovery as real-liquid
+localization. The shared resume point does not grant new execution approval.
+
 1. `AGENTS.md`, sections "Training protocol" and "Distributed execution and
    reproducibility".
 2. `README.md`, section "Source-held-out learning-rate and batch search", and
@@ -44,9 +51,10 @@ recommendation, a roadmap entry or a background notification.
   is not established (REPORTED).
 - The documented default protocol is different: full batch, fixed rate 1e-3,
   no scheduler. Say which protocol a run follows.
-- Recognition accuracy is 16/16 before training and for every arm. It cannot
-  rank learning rates. Rank by the pre-declared loss criterion on held-out
-  sources, stability across seeds, and gradient norms.
+- Historical global recognition saturates at 16/16; local readout alert
+  counts differ. Do not rank learning rates by reused semantic accuracy or
+  confuse convergence with localization. Use the predeclared protocol's
+  metric, comparable seeds, gradient norms, and calibration provenance.
 - The class loss saturates within about ten updates in the full-backbone arm.
   A faster fall of the training loss is not an improvement in what is learned.
 - The 16 selection sources were already used for two searches and many
@@ -55,13 +63,13 @@ recommendation, a roadmap entry or a background notification.
 
 ## Scientific limit you must state in every report
 
-A better learning rate improves convergence of the stated objective on the
-stated data. On the current sources the label is coupled with the acquisition
-cohort, so no optimiser setting can show that the model uses the liquid. The
-team's standing position is that no further training aimed at spill focus is
-run on the current sources. If a brief asks for a search whose stated purpose
-is to improve attention or localization on those sources, return this limit
-to the Principal Investigator before running anything.
+Better convergence does not prove that the model uses the liquid. The
+December bounded local study already compared frozen, selective/full
+fine-tuning, 2.1 and context-control arms with real allocated H100 resources.
+Do not repeat a learning-rate or unfreezing search merely to improve
+attention appearance. Any further authorized computation must address a
+specific surviving scientific hypothesis with independent evidence and
+predeclared controls. Historical job IDs are not live allocations.
 
 ## Execution rules
 
@@ -71,10 +79,11 @@ to the Principal Investigator before running anything.
 - Request or use resources only within the approved ceiling. Use explicit
   `srun` job steps. Record job ID, step ID, host, GPU types and count, and
   timezone.
-- Launch DDP with one rank per GPU. Confirm before the first full trial, with
-  a one-update smoke step, that each source appears once per update, that
-  ranks hold distinct sources, that reductions use global valid counts, and
-  that only global rank 0 writes consolidated files.
+- Use the GPU count and execution mode of the approved protocol. On a
+  single GPU, record single-process execution rather than claiming DDP.
+  For DDP, launch one rank per GPU and verify distinct rank samples, global
+  valid-count reductions and rank-0 consolidated writes in the approved
+  smoke step. Verify source exposure accounting in either case.
 - Keep the source-exposure budget equal across candidates. State how batch
   size changes the number of optimiser steps and the warm-up length.
 - Use the seeds the protocol names. Repeat the leading candidates on

@@ -21,6 +21,23 @@ and its key counts were recomputed from the manifest by the Principal
 Investigator. No experiment, training, inference or GPU job was run for this
 audit.
 
+## December 4 evidence update
+
+The historical November ledger below is preserved. For the latest verified
+data and architecture findings, read the [4 December 2026 V-JEPA 2 architectural audit](VJEPA2_ARCHITECTURAL_AUDIT_20261204.md). Its §3 independently
+rehashes the live corpus, checks all MP4 headers, and confirms previous
+research exposure by byte hash for every additional-source evaluation
+file. Its §7.3 reaggregates the saved removal controls per source.
+This resolves historical file-level independence as **not present**,
+without claiming leakage into the specific Experiment 81 checkpoint.
+The read-only December architecture audit preceded the approved
+[execution follow-up](SPILL_GROUNDING_FOLLOWUP_20261204.md), which confirms
+39 physical cold pairs from researcher provenance, measures five historical
+train/selection event overlaps, implements an opt-in grouped split, and
+reports subsequent H100 fits and failed localization calibration. An independent
+liquid reference remains unavailable. Earlier candidate pairing numbers below
+are historical, not current event provenance.
+
 ## 1. Status in one paragraph
 
 The pipeline separates the `clean` and `cold` source labels on every split
@@ -35,10 +52,10 @@ that breaks the coupling, decisions are unstable: the two absolute-clock
 models change their answer when only the clock origin changes, and 11 of 15
 model, clock and window combinations contradict the manifest label. That
 source is not a continuous recording but a pooled set of frames from several
-scenes, so no matched dry recording exists at all. The cold sources also look
-like about 37 two-view pairs of the same events, which lowers the number of
-independent cold samples and links the 76 "source-excluded" videos to the
-training set (section 3.1). Removal
+scenes, so no matched dry recording exists at all. The owner subsequently confirmed 39 consecutive cold event pairs;
+this lowers the known number of independent cold events and confirms
+five historical train/selection overlaps. See the December execution
+follow-up; section 3.1 retains the original candidate grouping. Removal
 tests inside cold sources show that the decision depends on a compact set of
 cells, but no independent reference for liquid location exists, so whether
 those cells are liquid has never been measured, only inspected by eye on a few
@@ -160,6 +177,18 @@ check that map peaks follow the visible liquid in the inspected videos.
 
 A separate dataset check, `balanced_78_clean_78_spill_20261021`, validates the
 156-source manifest and records one clip shorter than 64 frames.
+
+### Phase 4 — Grouped and local dual-polarity research (4 December 2026)
+
+Primary current evidence: [execution follow-up](SPILL_GROUNDING_FOLLOWUP_20261204.md).
+The [dual-polarity/depth report](../../reports/experiments/spill_windowed_jepa_comparison_20261204/report.md)
+records frozen, last4, full24, official frozen V-JEPA2.1, full-deep and
+invariant local arms, all100 updates. All full two-sign gates fail;
+context invariance improves generated-support recovery and some extra-file
+false alarms (V, all-head tables). Real liquid localization remains C4
+failed qualitative acceptance, C5 unmeasured, C6 unverified. Dark and
+bright appearances are retained without inferred temperature labels.
+No global trajectory retraining in this family.
 
 ## 5. Levers already pulled for spill focus
 

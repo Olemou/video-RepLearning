@@ -9,6 +9,19 @@ governs how claims are made.
 Adapted from `Claude_Scientific_Discovery_Lab/SCIENTIFIC_STANDARDS.md` and
 `EXPERIMENT_PROTOCOL.md`.
 
+## Current cross-agent application (4 December 2026)
+
+The [December architectural audit](VJEPA2_ARCHITECTURAL_AUDIT_20261204.md)
+was the read-only diagnosis. The researcher subsequently authorized bounded
+real-data investigation, corrective work and live-cluster experiments;
+the [execution follow-up](SPILL_GROUNDING_FOLLOWUP_20261204.md) records the
+specific scopes, actual results and limits. No arbitrary production or
+data changes are authorized. A validated independent material reference is required
+for real-liquid spatial metrics; if an annotation-free reference
+cannot be validated, report qualitative focus and intervention
+sensitivity only. Known synthetic location truth is instrument
+calibration, not real-liquid truth.
+
 ## 1. Evidence labels
 
 Every factual statement in an agent's output carries one label.
@@ -61,10 +74,10 @@ Rules:
   cold10 and cold13 are selection sources.
 - The 16 selection sources are a development set. They have been used for
   tuning and repeated inspection and cannot support a generalization claim.
-- "Source-excluded" means excluded by file ID and byte hash. Until the
-  two-view pairing of cold sources is settled, count each adjacent-ID cold
-  pair as one unit and state how many evaluation sources have a presumed
-  partner in the training set.
+- "Source-excluded" means excluded by file ID and byte hash. All 76 additional files are historically exposed by byte hash (December
+  audit §3.2). Until the cold two-view pairing is settled, conservatively
+  group candidate adjacent-ID pairs in sensitivity analyses and report
+  presumed partners; these are not certified independent event units.
 - `clean_folderImage81` is a pooled set of frames from several scenes. Do not
   describe it as a recording or as a matched dry control.
 - Durations and frame rates are conversion settings. Do not state physical
